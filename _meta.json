@@ -1,0 +1,13 @@
+{
+  "ownerId": "cclank",
+  "slug": "lanshu-waytovideo",
+  "version": "1.0.0",
+  "publishedAt": 1771777713337,
+  "engine": "jianying",
+  "model": "Seedance 2.0",
+  "features": ["t2v", "i2v", "v2v"],
+  "requirements": {
+    "python": ">=3.9",
+    "playwright": "required"
+  }
+}
